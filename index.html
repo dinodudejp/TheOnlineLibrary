@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>// CONTROVERSY ARCHIVE //</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="container">
+    <header>
+      <pre class="logo">
+╔══════════════════════════════════════╗
+║   CONTROVERSY ARCHIVE SYSTEM v2.0    ║
+║   ANONYMOUS NODE // LOCAL ONLY       ║
+╚══════════════════════════════════════╝
+      </pre>
+      <p class="tagline">> seek the signal beneath the noise_</p>
+    </header>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+      <div class="input-wrapper">
+        <span class="prompt">root@archive:~$</span>
+        <input type="text" id="topicInput" placeholder="enter target topic..." autocomplete="off" />
+      </div>
+      <button id="searchBtn">[ SCAN ]</button>
+    </section>
+
+    <!-- LIVE RESULTS -->
+    <section id="results" class="hidden">
+      <h2 id="topicTitle"></h2>
+      <p class="disclaimer">
+        // Live data from Hacker News. Results are public discussions only. Always verify primary sources.
+      </p>
+
+      <div id="liveResults" class="live-results"></div>
+
+      <div class="save-section">
+        <h3>// SAVE THIS SCAN</h3>
+        <textarea id="notes" placeholder="> inject observations, contradictions, questions..."></textarea>
+        <button id="saveBtn">[ SAVE TO LOCAL ARCHIVE ]</button>
+      </div>
+    </section>
+
+    <!-- LOCAL BOARD (anonymous 4chan-style) -->
+    <section class="board-section">
+      <h2>// LOCAL ANONYMOUS BOARD</h2>
+      <p class="muted">> posts exist only in this browser. No accounts. No cloud.</p>
+
+      <div class="post-form">
+        <input type="text" id="postTitle" placeholder="Subject (optional)" />
+        <textarea id="postBody" placeholder="> your finding, link, or theory..."></textarea>
+        <button id="postBtn">[ POST ANONYMOUSLY ]</button>
+      </div>
+
+      <div id="boardPosts" class="board-posts"></div>
+    </section>
+
+    <!-- PERSONAL ARCHIVE -->
+    <section class="archive-section">
+      <h2>// PERSONAL ARCHIVE</h2>
+      <p class="muted">> saved scans stored in local browser storage</p>
+      <div id="archiveList"></div>
+      <div class="archive-actions">
+        <button id="exportBtn">[ EXPORT EVERYTHING ]</button>
+        <button id="clearBtn" class="danger">[ WIPE ALL LOCAL DATA ]</button>
+      </div>
+    </section>
+
+    <!-- STARTER TOPICS -->
+    <section class="starter-topics">
+      <h2>// KNOWN HOT NODES</h2>
+      <div class="topic-chips" id="starterTopics"></div>
+    </section>
+  </div>
+
+  <footer>
+    <p>> local node only // data never leaves this browser // verify everything_</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
